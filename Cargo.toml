@@ -5,6 +5,7 @@ members = [
     "crates/strata-engine",
     "crates/strata-proto",
     "crates/strata-server",
+    "crates/stratad",
 ]
 
 [workspace.package]
