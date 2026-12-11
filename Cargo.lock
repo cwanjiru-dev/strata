@@ -403,6 +403,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "strata-proto"
+version = "0.1.0"
+dependencies = [
+ "bytes",
+ "proptest",
+ "thiserror",
+]
+
+[[package]]
 name = "strata-wal"
 version = "0.1.0"
 dependencies = [

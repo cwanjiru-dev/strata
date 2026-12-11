@@ -3,6 +3,7 @@ resolver = "2"
 members = [
     "crates/strata-wal",
     "crates/strata-engine",
+    "crates/strata-proto",
 ]
 
 [workspace.package]
@@ -19,6 +20,7 @@ categories = ["database-implementations", "asynchronous"]
 [workspace.dependencies]
 strata-wal = { path = "crates/strata-wal", version = "0.1.0" }
 strata-engine = { path = "crates/strata-engine", version = "0.1.0" }
+strata-proto = { path = "crates/strata-proto", version = "0.1.0" }
 
 anyhow = "1"
 bytes = "1"
