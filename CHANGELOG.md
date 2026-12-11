@@ -8,6 +8,9 @@ CONTRIBUTING.md).
 
 ## [Unreleased]
 
+### Added
+- Security policy, code of conduct, structured issue forms and `.editorconfig`.
+
 ## [0.1.0] - 2026-12-11
 
 ### Added

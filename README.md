@@ -275,6 +275,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). In short: run the four CI commands
 above, add tests for every behaviour change, and document every new public
 item.
 
+Please follow the [code of conduct](CODE_OF_CONDUCT.md), and report security
+problems privately as described in [SECURITY.md](SECURITY.md). Release notes
+are in [CHANGELOG.md](CHANGELOG.md).
+
 ## License
 
 Licensed under either of [Apache License, Version 2.0](LICENSE-APACHE) or
