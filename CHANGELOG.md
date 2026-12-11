@@ -10,6 +10,7 @@ CONTRIBUTING.md).
 
 ### Added
 - Security policy, code of conduct, structured issue forms and `.editorconfig`.
+- `cargo-deny` policy (`deny.toml`) for licences, bans, sources and RustSec advisories, enforced in CI.
 
 ## [0.1.0] - 2026-12-11
 

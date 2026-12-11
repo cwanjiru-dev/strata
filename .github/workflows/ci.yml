@@ -52,6 +52,15 @@ jobs:
       - name: Run examples
         run: cargo run --locked -p strata-engine --example ledger
 
+  deny:
+    name: cargo-deny (licences, bans, sources, advisories)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: EmbarkStudios/cargo-deny-action@v2
+        with:
+          command: check all
+
   docs:
     name: rustdoc
     runs-on: ubuntu-latest

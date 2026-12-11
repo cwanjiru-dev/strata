@@ -63,6 +63,7 @@ cargo fmt --all --check
 cargo clippy --workspace --all-targets -- -D warnings
 cargo test --workspace
 cargo doc --workspace --no-deps
+cargo deny check          # supply-chain policy in deny.toml (cargo install --locked cargo-deny)
 
 # Run the server
 cargo run --release -p stratad -- --data-dir ./data --listen 127.0.0.1:7878
@@ -271,7 +272,7 @@ These features fit the current design and make good first contributions:
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). In short: run the four CI commands
+See [CONTRIBUTING.md](CONTRIBUTING.md). In short: run the CI commands
 above, add tests for every behaviour change, and document every new public
 item.
 
