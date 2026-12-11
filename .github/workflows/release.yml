@@ -40,7 +40,7 @@ jobs:
             export -f sha256sum
           fi
           scripts/package-release.sh "$GITHUB_REF_NAME" ${{ matrix.target }}
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: stratad-${{ matrix.target }}
           path: dist/*
