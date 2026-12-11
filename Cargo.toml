@@ -31,7 +31,7 @@ clap = { version = "4", features = ["derive", "env"] }
 crc32fast = "1"
 proptest = "1"
 tempfile = "3"
-thiserror = "1"
+thiserror = "2"
 tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "net", "io-util", "time", "signal"] }
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
