@@ -412,6 +412,19 @@ dependencies = [
 ]
 
 [[package]]
+name = "strata-server"
+version = "0.1.0"
+dependencies = [
+ "bytes",
+ "strata-engine",
+ "strata-proto",
+ "tempfile",
+ "thiserror",
+ "tokio",
+ "tracing",
+]
+
+[[package]]
 name = "strata-wal"
 version = "0.1.0"
 dependencies = [
