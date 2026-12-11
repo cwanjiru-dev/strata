@@ -3,3 +3,4 @@
 *.profraw
 /data
 .DS_Store
+/dist

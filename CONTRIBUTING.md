@@ -47,3 +47,8 @@ Readers must reject versions they do not understand rather than guessing.
 We use [Conventional Commits](https://www.conventionalcommits.org/):
 `feat(engine): …`, `fix(wal): …`, `test(server): …`, `docs: …`, `ci: …`.
 Keep commits focused; explain *why* in the body.
+
+## Releasing
+
+1. Bump `version` in the workspace `Cargo.toml` (and the internal dependency versions) and move the *Unreleased* entries in `CHANGELOG.md` under the new version.
+2. Tag with `git tag -a vX.Y.Z -m "strata X.Y.Z"` and push the tag. The release workflow runs the tests, builds `stratad` for each platform, checks that the tag matches `stratad --version`, and publishes the archives with `SHA256SUMS`.

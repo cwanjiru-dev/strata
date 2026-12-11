@@ -11,6 +11,7 @@ CONTRIBUTING.md).
 ### Added
 - Security policy, code of conduct, structured issue forms and `.editorconfig`.
 - `cargo-deny` policy (`deny.toml`) for licences, bans, sources and RustSec advisories, enforced in CI.
+- Release workflow: tagging `vX.Y.Z` tests, builds and publishes `stratad` binaries for Linux (x86_64, aarch64) and macOS (aarch64) with a `SHA256SUMS` file. The tag must match the crate version.
 
 ## [0.1.0] - 2026-12-11
 
