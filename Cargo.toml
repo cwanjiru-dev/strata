@@ -1,0 +1,47 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/strata-wal",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/cwanjiru-dev/strata"
+homepage = "https://github.com/cwanjiru-dev/strata"
+authors = ["Caroline Wanjiru <carolinenyaga75@gmail.com>"]
+keywords = ["wal", "storage", "database", "key-value", "tokio"]
+categories = ["database-implementations", "asynchronous"]
+
+[workspace.dependencies]
+strata-wal = { path = "crates/strata-wal", version = "0.1.0" }
+
+anyhow = "1"
+bytes = "1"
+clap = { version = "4", features = ["derive", "env"] }
+crc32fast = "1"
+proptest = "1"
+tempfile = "3"
+thiserror = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "net", "io-util", "time", "signal"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+rust_2018_idioms = { level = "warn", priority = -1 }
+unreachable_pub = "warn"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+dbg_macro = "warn"
+todo = "warn"
+unwrap_used = "warn"
+undocumented_unsafe_blocks = "deny"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
